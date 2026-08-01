@@ -1,0 +1,44 @@
+[
+  {
+    "company": "Anthropic",
+    "ats": "greenhouse",
+    "token": "anthropic",
+    "note": "verified live 2026-08-01"
+  },
+  {
+    "company": "Ramp",
+    "ats": "ashby",
+    "token": "ramp",
+    "note": "verified live 2026-08-01; exposes isRemote + compensation"
+  },
+  {
+    "company": "Palantir",
+    "ats": "lever",
+    "token": "palantir",
+    "note": "verified live 2026-08-01"
+  },
+  {
+    "company": "Spotify",
+    "ats": "lever",
+    "token": "spotify",
+    "note": "verified live 2026-08-01"
+  },
+  {
+    "company": "Plaid",
+    "ats": "lever",
+    "token": "plaid",
+    "note": "verified live 2026-08-01 \u2014 returned 0 postings (EMPTY, not broken)"
+  },
+  {
+    "company": "Brex",
+    "ats": "lever",
+    "token": "brex",
+    "note": "KNOWN-BAD ON PURPOSE: 404s. Kept as a permanent live control so a NOT_FOUND path is always exercised \u2014 if this ever reports OK/EMPTY the state machine has broken."
+  },
+  {
+    "company": "RemoteOK",
+    "ats": "remoteok",
+    "token": "-",
+    "note": "ported source, verified live 2026-08-01; 100% remote by definition, attribution required"
+  }
+]
